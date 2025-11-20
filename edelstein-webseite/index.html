@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Edelsteine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="bg-blobs" aria-hidden="true">
+      <div class="blob1"></div>
+      <div class="blob2"></div>
+      <div class="blob3"></div>
+      <div class="blob4"></div>
+    </div>
+    <header>
+      <div class="nav-container">
+        <a href="#">
+        <img class="logo" src="/img/edelstein-logo.svg" alt="Logo"/></a>
+        <!-- <nav>
+          <ul>
+            <li>Startseite</li>
+            <li>Lorem Ipsum</li>
+            <li>Impressum</li>
+          </ul>
+        </nav> -->
+      </div>
+      <div class="stage">
+        <h1>Die Magie</br>der Steine</h1>
+        <p>
+          Willkommen in der Welt der Steine. Tauche ein in eine einzigartige
+          Sammlung wunderschöner Natursteine und entdecke ihre Farben, Formen
+          und Bedeutungen. Erfahre mehr über ihre Herkunft und die Geschichten,
+          die sie seit Jahrtausenden erzählen.
+        </p>
+        <input type="search" id="search" placeholder="Nach Stein suchen...">
+<div class="filters">
+
+  <div class="filter-group">
+    <button class="filter-btn">Rarität ▾</button>
+    <div class="dropdown rarity-dropdown" id="rarityFilters">
+      <label><input type="checkbox" value="Sehr selten"> Sehr selten</label>
+      <label><input type="checkbox" value="Selten"> Selten</label>
+      <label><input type="checkbox" value="Mäßig selten"> Mäßig selten</label>
+      <label><input type="checkbox" value="Häufig"> Häufig</label>
+    </div>
+  </div>
+
+  <div class="filter-group">
+    <button class="filter-btn">Farbe ▾</button>
+    <div class="dropdown color-dropdown" id="colorFilters">
+      <!-- Wird dynamisch aus JSON gefüllt -->
+    </div>
+  </div>
+   <!-- Reset Button -->
+   <button id="resetFilters" class="filter-btn">Filter zurücksetzen</button>
+  </div>
+
+
+</div>
+
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </header>
+    <main>
+    </main>
+    <div class="container">
+    <div id="noResults" style="display: none;">
+      <h2>Sorry!</h2>
+    <p>Keine Ergebnisse gefunden.</p>
+  </div>
+</div>
+<a href="#" id="backToTop" title="Zurück nach oben">↑</a>
+
+    <footer>
+      <a class="footer-link" href="#">Impressum</a>
+    </footer>
+    <script src="js/cards.js"></script>
+  </body>
+</html>
